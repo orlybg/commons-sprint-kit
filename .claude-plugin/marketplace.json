@@ -1,0 +1,24 @@
+{
+  "name": "commons-sprints",
+  "owner": {
+    "name": "Orlando Briceno Gomez",
+    "url": "https://github.com/orlybg"
+  },
+  "description": "Contributor tooling for Salesforce.org Open Source Commons sprint projects, after Metecho.",
+  "plugins": [
+    {
+      "name": "commons-sprint-kit",
+      "source": "./",
+      "description": "The Metecho contribution loop run locally against any CumulusCI project, plus a skill that derives a project's AGENTS.md from its metadata.",
+      "category": "salesforce",
+      "keywords": [
+        "salesforce",
+        "cumulusci",
+        "metecho",
+        "scratch-org",
+        "open-source-commons",
+        "sfdx"
+      ]
+    }
+  ]
+}
